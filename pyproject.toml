@@ -1,0 +1,10 @@
+[project]
+name = "telopalign"
+version = "0.1.46"
+description = "TelopAlign — Native Windows screen-text (telop/sign) frame aligner and translation helper for Aegisub workflows (PySide6 + libmpv)."
+license = {text = "GPL-3.0-or-later"}
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

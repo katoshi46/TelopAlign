@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="68%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark slate badge -->
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" stroke="#334155" stroke-width="6"/>
+
+  <!-- Subtle inner viewport guide -->
+  <rect x="44" y="46" width="168" height="122" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#1E293B" stroke-width="3"/>
+
+  <!-- Sky-blue ROI viewfinder corner brackets -->
+  <path d="M44 82 V60 Q44 46 58 46 H80" fill="none" stroke="url(#accentGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 46 H198 Q212 46 212 60 V82" fill="none" stroke="url(#accentGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 132 V154 Q44 168 58 168 H80" fill="none" stroke="url(#accentGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 168 H198 Q212 168 212 154 V132" fill="none" stroke="url(#accentGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stylized crisp T (Telop) glyph -->
+  <rect x="84" y="70" width="88" height="22" rx="7" fill="#F8FAFC"/>
+  <rect x="116" y="78" width="24" height="68" rx="7" fill="#F8FAFC"/>
+
+  <!-- Amber accent subtitle alignment marker bar -->
+  <rect x="82" y="158" width="92" height="9" rx="4.5" fill="#F59E0B"/>
+
+  <!-- Frame-aligned timeline bar at bottom -->
+  <rect x="46" y="196" width="164" height="10" rx="5" fill="#1E293B"/>
+  <rect x="74" y="196" width="108" height="10" rx="5" fill="url(#barGrad)"/>
+
+  <!-- Timeline frame ticks -->
+  <rect x="52" y="212" width="4" height="8" rx="2" fill="#475569"/>
+  <rect x="72" y="210" width="5" height="12" rx="2.5" fill="#38BDF8"/>
+  <rect x="96" y="212" width="4" height="8" rx="2" fill="#475569"/>
+  <rect x="118" y="212" width="4" height="8" rx="2" fill="#475569"/>
+  <rect x="140" y="212" width="4" height="8" rx="2" fill="#475569"/>
+  <rect x="160" y="212" width="4" height="8" rx="2" fill="#475569"/>
+  <rect x="179" y="210" width="5" height="12" rx="2.5" fill="#F59E0B"/>
+  <rect x="200" y="212" width="4" height="8" rx="2" fill="#475569"/>
+</svg>
